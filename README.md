@@ -12,8 +12,8 @@ Esta cuarta versión parte de la Actividad 3 (estado global con Zustand, persist
 
 ## Enlaces
 
-- Repositorio: PENDIENTE_GITHUB
-- Aplicación publicada: PENDIENTE_VERCEL
+- Repositorio: https://github.com/Mmorenor-292/pulso-abierto-4
+- Aplicación publicada: https://pulso-abierto-4.vercel.app
 
 ## Tecnologías
 
@@ -73,7 +73,7 @@ Otros comandos:
 - Framework: Vite. Comando de build: `npm run build`. Carpeta de salida: `dist`.
 - Variables de entorno: ninguna (CoinGecko se usa sin clave).
 - `vercel.json` redirige todas las rutas a `index.html`, para que una ruta como `/criptomonedas/bitcoin` funcione al recargar o al abrirla con un enlace directo (sin él, Vercel respondería 404, porque esa ruta la resuelve React Router en el navegador y no existe como archivo).
-- URL: PENDIENTE_VERCEL
+- URL: https://pulso-abierto-4.vercel.app
 
 ## Refactor de mantenibilidad
 
@@ -167,5 +167,9 @@ Si el `id` del detalle no es una de las tres criptomonedas, la página dice "Cri
 - **Lint:** `npm run lint` sin advertencias ni errores.
 - **Build correcto:** `npm run build` sin errores; genera `dist/`.
 - **Preview revisada:** `npm run preview`; consulta, filtro, detalle, favoritas tras recargar y página inexistente funcionan.
-- **Despliegue:** PENDIENTE_DESPLIEGUE
-- **Fecha de verificación:** PENDIENTE_FECHA
+- **Despliegue:** publicado en Vercel desde la rama `main` de GitHub, en https://pulso-abierto-4.vercel.app. En la URL pública se revisó:
+  - recargar `/criptomonedas/solana` abre el detalle (sin 404);
+  - una favorita marcada sigue marcada después de recargar;
+  - el formulario muestra el error con 1 letra y filtra a bitcoin con "bit";
+  - a 375 px de ancho (celular) todo se lee y no hay scroll horizontal.
+- **Fecha de verificación:** 8 de diciembre de 2026.
